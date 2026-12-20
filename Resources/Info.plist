@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>FoldSpace</string>
+    <key>CFBundleIdentifier</key><string>com.foldspace.desktop</string>
+    <key>CFBundleName</key><string>FoldSpace</string>
+    <key>CFBundleDisplayName</key><string>FoldSpace</string>
+    <key>CFBundleIconFile</key><string>FoldSpace</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.1.0</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key><array><string>en</string><string>zh-Hans</string><string>es</string><string>ja</string><string>ko</string></array>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAccessibilityUsageDescription</key><string>FoldSpace uses Accessibility to arrange, resize, and activate your windows.</string>
+</dict>
+</plist>
